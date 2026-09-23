@@ -1,0 +1,27 @@
+﻿territoire,unite,n_indicateurs,valeur_mediane,valeur_min,valeur_max
+France,non precise,577,24.0,0.0,6.766307706467091e+17
+Alpes-Maritimes|France,non precise,104,41.5,0.0,855.0
+France,%,86,7.5,0.0,100.0
+Var,non precise,55,21.0,0.0,115115.0
+Alpes-Maritimes|Var|France,non precise,14,30.195,1.44,115.0
+France,places,11,6400.0,0.0,218200.0
+Alpes-Maritimes|France,enfants,10,2043.0,85.0,31000.0
+France,personnes,8,1226.5,0.0,44000.0
+France,€,6,321656588.0,25.0,661022988.0
+Bouches-du-Rhone|PACA,non precise,5,14.0,8.0,13259.0
+Var,euros,4,770.0,660.0,880.0
+Var|France,non precise,3,13.0,5.0,39.0
+PACA,non precise,3,7.0,4.0,30.0
+Bouches-du-Rhone|France,non precise,3,4.0,3.0,25.0
+Alpes-Maritimes|France,%,3,24.0,15.5,39.0
+Var,%,3,252.0,77.1,266.0
+Alpes-Maritimes,non precise,2,59.5,4.0,115.0
+Bouches-du-Rhone,non precise,2,48.5,4.0,93.0
+Alpes-Maritimes|France,personnes,1,6000.0,6000.0,6000.0
+PACA|France,personnes,1,6000.0,6000.0,6000.0
+France,enfants,1,827.0,827.0,827.0
+France,demandes,1,0.0,0.0,0.0
+Var,enfants,1,3000.0,3000.0,3000.0
+Var,personnes,1,350000.0,350000.0,350000.0
+Var|France,familles,1,0.0,0.0,0.0
+Var|France,personnes,1,0.0,0.0,0.0
