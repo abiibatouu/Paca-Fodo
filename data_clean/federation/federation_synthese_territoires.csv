@@ -1,0 +1,9 @@
+﻿territoire,theme,unite,n_indicateurs,valeur_mediane,valeur_min,valeur_max
+PACA,autre,non precise,4,20.0,8.0,250.0
+Bouches-du-Rhone,autre,non precise,3,3.0,3.0,4.0
+Bouches-du-Rhone,hebergement,non precise,2,27.0,24.0,30.0
+Alpes-Maritimes,autre,non precise,1,4.0,4.0,4.0
+Bouches-du-Rhone|PACA,autre,non precise,1,13259.0,13259.0,13259.0
+PACA,hebergement,non precise,1,4.0,4.0,4.0
+PACA,hebergement,places,1,300.0,300.0,300.0
+PACA,sans_domicile,personnes,1,6000.0,6000.0,6000.0
