@@ -1,2 +1,17 @@
-.venv
+# Environnement
+.venv/
+
+# Caches Python et outils
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Fichiers trop lourds pour Git
 data_brut/base-cc-emploi-pop-active-2021_csv.zip
+*.mp4
+
+# Sorties du pipeline (reconstruites par une commande)
+data/processed/
+mlruns/
